@@ -9,28 +9,28 @@
         <h1>フォーム入力</h1>
         <form action="confirm.php" method="post">
             <label for="name">名前:</label>
-            <input type="text" id="name" name="name" autocomplete="name"><br>
+            <input type="text" id="name" name="name" autocomplete="name">
 
             <label for="age">年齢:</label>
-            <input type="number" id="age" name="age"><br>
+            <input type="number" id="age" name="age">
 
             <label for="phone">電話番号:</label>
-            <input type="tel" id="phone" name="tel" autocomplete="tel"><br>
+            <input type="tel" id="phone" name="tel" autocomplete="tel">
 
             <label for="email">メールアドレス:</label>
-            <input type="email" id="email" name="email"><br>
+            <input type="email" id="email" name="email">
 
             <label for="address">住所:</label>
-            <input type="text" id="address" name="address" autocomplete="address"><br>
+            <input type="text" id="address" name="address" autocomplete="address">
 
             <label for="question">質問:</label>
-            <input type="text" id="question" name="question"><br>
+            <input type="text" id="question" name="question">
 
             <label for="gender">性別:</label>
             <select id="gender" name="gender">
                 <option value="男性">男性</option>
                 <option value="女性">女性</option>
-            </select><br>
+            </select>
 
             <button type="submit">送信</button>
         </form>
