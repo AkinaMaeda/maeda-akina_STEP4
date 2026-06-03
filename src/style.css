@@ -41,6 +41,7 @@ select[id="gender"] {
 }
 
 button[type="submit"] {
+    display: block;
     background-color: #436fe9;
     color: white;
     padding: 10px 20px;
